@@ -1,0 +1,12 @@
+{
+  "baskets": 5000,
+  "spend_usd": 752644.55,
+  "avg_basket_usd": 150.53,
+  "avg_items": 2.29,
+  "top_gift_category": "Electronics",
+  "top_segment": "Students",
+  "online_mobile_share_pct": 66.4,
+  "return_rate_pct": 9.2,
+  "avg_satisfaction": 3.5,
+  "synthetic": true
+}
